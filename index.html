@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tung Fung Business Consultancy Co., Limited | Index</title><meta name="description" content="Hong Kong business consultancy, shop fit-out, and interior design services.">
+<style>
+:root{
+  --bg:#f7fafc; --card:#ffffff; --card2:#fbfdff; --text:#0f172a; --muted:#64748b;
+  --line:#e2e8f0; --accent:#2563eb; --accent2:#8b5cf6; --shadow:0 22px 56px rgba(2,8,23,.08);
+}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;font-family:Segoe UI,Arial,sans-serif;color:var(--text);background:linear-gradient(180deg,#fbfdff,var(--bg))}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.nav{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-inner{display:flex;justify-content:space-between;align-items:center;padding:16px 0;gap:14px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.mark{width:42px;height:42px;border-radius:14px;background:linear-gradient(135deg,#38bdf8,#8b5cf6)}
+.brand strong{display:block;font-family:Georgia,serif;letter-spacing:.02em}
+.brand span{display:block;font-size:12px;color:var(--muted)}
+.links{display:flex;gap:10px;flex-wrap:wrap}
+.links a{text-decoration:none;padding:10px 14px;border-radius:999px;color:var(--muted)}
+.links a:hover{background:#fff;border:1px solid var(--line);color:var(--text)}
+.hero{padding:36px 0 22px}
+.hero-card{min-height:650px;border-radius:36px;overflow:hidden;position:relative;background:
+linear-gradient(90deg, rgba(7,17,31,.88) 0%, rgba(7,17,31,.64) 44%, rgba(7,17,31,.18) 72%, rgba(7,17,31,.04) 100%),
+url('assets/hero.svg') center/cover no-repeat;box-shadow:0 28px 70px rgba(15,23,42,.14)}
+.hero-inner{max-width:740px;padding:76px 68px;color:#f2fbff}
+.kicker{display:inline-flex;padding:8px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);font-size:13px}
+h1,h2,h3{font-family:Georgia,'Times New Roman',serif}
+h1{margin:20px 0 16px;font-size:clamp(42px,6vw,74px);line-height:1.02;letter-spacing:-.03em}
+h2{font-size:40px;margin:0}
+.lead{font-size:18px;line-height:1.85;color:#d8edf7}
+.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 18px;border-radius:14px;text-decoration:none;font-weight:700}
+.btn-primary{background:linear-gradient(135deg,#38bdf8,#8b5cf6);color:#07111f;box-shadow:0 16px 36px rgba(56,189,248,.25)}
+.btn-secondary{background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.18)}
+.float{position:absolute;right:28px;bottom:28px;width:min(430px,calc(100% - 56px));background:rgba(255,255,255,.95);border:1px solid var(--line);border-radius:24px;padding:24px;box-shadow:var(--shadow)}
+.float h3{margin:0 0 14px;font-size:24px}
+.list{display:grid;gap:12px}
+.item{display:grid;grid-template-columns:150px 1fr;gap:14px;padding:12px 0;border-top:1px solid var(--line)}
+.item:first-child{border-top:none;padding-top:0}
+.item strong{font-size:12px;color:#0f766e;text-transform:uppercase;letter-spacing:.06em}
+.section{padding:36px 0}
+.heading{display:flex;justify-content:space-between;gap:22px;align-items:end;flex-wrap:wrap;margin-bottom:20px}
+.heading p{margin:0;max-width:760px;color:var(--muted);line-height:1.8}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.grid2{display:grid;grid-template-columns:1.1fr .9fr;gap:22px}
+.card{background:linear-gradient(180deg,var(--card),var(--card2));border:1px solid var(--line);border-radius:26px;padding:24px;box-shadow:var(--shadow)}
+.media{height:230px;border-radius:20px;background:#0f172a center/contain no-repeat;border:1px solid rgba(56,189,248,.14);margin-bottom:18px}
+.badge{display:inline-flex;padding:7px 12px;border-radius:999px;font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#0369a1;background:#e0f2fe;border:1px solid #bae6fd}
+.card h3{margin:0 0 10px;font-size:28px}
+.card p{margin:0;color:var(--muted);line-height:1.82}
+.details,.quotes,.legalblock{display:grid;gap:14px}
+.detail{display:grid;grid-template-columns:170px 1fr;gap:16px;padding:16px;border-radius:18px;background:#fff;border:1px solid var(--line)}
+.detail strong{color:#0369a1;text-transform:uppercase;font-size:12px;letter-spacing:.06em}
+.note{margin-top:16px;padding:16px 18px;border-radius:18px;background:#ecfeff;border:1px solid #bae6fd;color:#155e75;line-height:1.75}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:16px}
+.step{padding:18px;border-radius:20px;background:#fff;border:1px solid var(--line)}
+.step b{display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;border-radius:999px;background:#e0f2fe;color:#0369a1;margin-bottom:12px}
+.quote{padding:20px;border-radius:20px;background:#fff;border:1px solid var(--line)}
+.quote p,.legalblock p{margin:0 0 10px;color:var(--muted);line-height:1.8}
+.quote strong{display:block}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+input,textarea,select{width:100%;padding:14px;border-radius:14px;border:1px solid var(--line);background:#fff;font:inherit;color:var(--text)}
+textarea{min-height:130px;resize:vertical}.full{grid-column:1/-1}
+.footer{margin-top:44px;border-top:1px solid var(--line);padding:30px 0 42px;color:var(--muted)}
+.footer-inner{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.small{font-size:14px}
+@media(max-width:1000px){.grid3,.grid2,.steps,.form-grid{grid-template-columns:1fr}.hero-card{min-height:unset}.float{position:static;margin:24px}}
+@media(max-width:720px){.hero-inner{padding:34px 24px}h1{font-size:42px}h2{font-size:32px}.item,.detail{grid-template-columns:1fr}}
+</style>
+</head>
+<body><nav class="nav"><div class="wrap nav-inner"><a class="brand" href="index.html"><div class="mark"></div><div><strong>Tung Fung Business Consultancy Co., Limited</strong><span>東豐商務咨詢有限公司</span></div></a><div class="links"><a href="index.html">Home</a><a href="business-consulting.html">Business Consulting</a><a href="shop-fit-out.html">Shop Fit-Out</a><a href="interior-design.html">Interior Design</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div></div></nav>
+<section class="hero"><div class="wrap"><div class="hero-card"><div class="hero-inner">
+<div class="kicker">Hong Kong Business Consultancy • Commercial Fit-Out • Design</div>
+<h1>Professional business consultancy and space delivery services for retail and commercial projects.</h1>
+<p class="lead">Tung Fung Business Consultancy Co., Limited provides business consultancy, residential and commercial interior works, shop fit-out support, and design services for clients seeking practical project coordination and implementation in Hong Kong.</p>
+<div class="actions"><a class="btn btn-primary" href="business-consulting.html">View Services</a><a class="btn btn-secondary" href="contact.html">Make an Enquiry</a></div>
+</div><div class="float"><h3>Company Overview</h3><div class="list">
+<div class="item"><strong>Business</strong><div>Tung Fung Business Consultancy Co., Limited</div></div>
+<div class="item"><strong>Chinese Name</strong><div>東豐商務咨詢有限公司</div></div>
+<div class="item"><strong>Address</strong><div>Flat/Rm 505, 5/F, King's Commercial Building, 2-4 Chatham Court, Tsim Sha Tsui, Kowloon, Hong Kong</div></div>
+<div class="item"><strong>Email</strong><div>vcarcorp@gmail.com</div></div>
+<div class="item"><strong>Business Registration</strong><div>73199002</div></div>
+</div></div></div></div></section>
+
+<section class="section"><div class="wrap"><div class="heading"><div><span class="badge">Services Overview</span><h2>Business support, fit-out, and design.</h2></div><p>Our public business profile is structured around consultancy, retail and shop interior works, project coordination, and design-led commercial services.</p></div>
+<div class="grid3">
+<div class="card"><div class="media" style="background-image:url('assets/consulting.svg')"></div><h3>Business Consulting</h3><p>Commercial advisory, project setup support, documentation coordination, and practical consulting services for businesses and property-related projects.</p></div>
+<div class="card"><div class="media" style="background-image:url('assets/fitout.svg')"></div><h3>Shop Fit-Out</h3><p>Retail interior works, shop fitting support, renovation coordination, and commercial space setup for businesses requiring operational-ready premises.</p></div>
+<div class="card"><div class="media" style="background-image:url('assets/design.svg')"></div><h3>Interior Design</h3><p>Concept planning, layout review, interior design coordination, and presentation support for residential and commercial spaces.</p></div>
+</div></div></section>
+
+<section class="section"><div class="wrap grid2">
+<div class="card"><span class="badge">How We Work</span><h3 style="margin-top:14px">A practical service delivery model</h3><div class="steps">
+<div class="step"><b>1</b><div><strong>Assess</strong><br><span class="small" style="color:#64748b">Understand project goals and site conditions.</span></div></div>
+<div class="step"><b>2</b><div><strong>Plan</strong><br><span class="small" style="color:#64748b">Define scope, budget, and design direction.</span></div></div>
+<div class="step"><b>3</b><div><strong>Coordinate</strong><br><span class="small" style="color:#64748b">Support implementation and contractor communication.</span></div></div>
+<div class="step"><b>4</b><div><strong>Deliver</strong><br><span class="small" style="color:#64748b">Complete project setup and follow-up.</span></div></div>
+</div><div class="note">Typical work may include consultancy, commercial space planning, fit-out coordination, store preparation, interior works, and design support.</div></div>
+<div class="card"><span class="badge">Corporate Information</span><h3 style="margin-top:14px">Public business identity</h3><div class="media" style="background-image:url('assets/corporate.svg');height:220px"></div><p>The company website is intended to present a clear public business profile for operational review, client enquiries, and Google Ads business verification.</p></div>
+</div></section>
+<footer class="footer"><div class="wrap footer-inner"><div>© 2026 Tung Fung Business Consultancy Co., Limited • Business Consultancy • Shop Fit-Out • Interior Design</div><div>vcarcorp@gmail.com</div></div></footer></body></html>
